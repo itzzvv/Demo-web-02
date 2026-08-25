@@ -1,0 +1,6 @@
+{
+  "name": "Zaika Heritage - Indian Spice & Masala Marketplace",
+  "description": "A modern, premium D2C e-commerce storefront for authentic Indian masalas, whole spices, regional blends, and artisanal seasoning collections with rich textures and modern product presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+}
+
+/* Layer 1 & 2: Handmade Parchment Header Texture */
+.bg-parchment-header {
+  background-color: #FAF6EE;
+  background-image: 
+    radial-gradient(#E8DBC8 0.65px, transparent 0.65px),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.4) 0%, rgba(243, 233, 219, 0.6) 100%),
+    repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(216, 195, 170, 0.04) 3px, rgba(216, 195, 170, 0.04) 4px),
+    repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(216, 195, 170, 0.03) 40px, rgba(216, 195, 170, 0.03) 41px);
+  background-size: 18px 18px, 100% 100%, 100% 4px, 41px 100%;
+}
+
+/* Deep Spice Bazaar Multi-Layer Canvas */
+.bg-spice-bazaar-canvas {
+  background-color: #1A0D08;
+  background-image: 
+    /* Subtle radial warmth lights */
+    radial-gradient(circle at 15% 15%, rgba(229, 140, 54, 0.08) 0%, transparent 40%),
+    radial-gradient(circle at 85% 45%, rgba(140, 58, 36, 0.07) 0%, transparent 50%),
+    radial-gradient(circle at 50% 85%, rgba(229, 140, 54, 0.06) 0%, transparent 45%),
+    /* Micro grain */
+    radial-gradient(rgba(255, 220, 180, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+}
+
+/* Botanical Spice Silhouette Pattern Overlay */
+.bg-spice-botanical-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='180' height='180' viewBox='0 0 180 180' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3C!-- Star Anise --%3E%3Cpath d='M40 25 C42 18 48 18 50 25 C54 22 58 26 56 32 C62 34 62 40 56 42 C58 48 54 52 50 49 C48 56 42 56 40 49 C36 52 32 48 34 42 C28 40 28 34 34 32 C32 26 36 22 40 25 Z' stroke='%23DFCBB9' stroke-width='1.1' stroke-opacity='0.08' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='45' cy='37' r='2' fill='%23DFCBB9' fill-opacity='0.08'/%3E%3C!-- Cardamom Pod --%3E%3Cpath d='M130 35 C122 28 118 42 126 50 C134 58 148 54 141 46 C138 42 135 38 130 35 Z' stroke='%23DFCBB9' stroke-width='1.1' stroke-opacity='0.07'/%3E%3Cpath d='M126 50 Q130 42 141 46' stroke='%23DFCBB9' stroke-width='0.8' stroke-opacity='0.06'/%3E%3C!-- Cinnamon Stick --%3E%3Cpath d='M25 115 L65 145 M28 111 L68 141 M30 119 L70 149' stroke='%23DFCBB9' stroke-width='1.2' stroke-opacity='0.08' stroke-linecap='round'/%3E%3Cellipse cx='27' cy='113' rx='2.5' ry='4' transform='rotate(35 27 113)' stroke='%23DFCBB9' stroke-width='1' stroke-opacity='0.08'/%3E%3C!-- Clove --%3E%3Cpath d='M135 125 L145 145 M132 123 C130 120 134 117 138 118 C141 116 145 119 143 123 C145 126 142 129 138 128 C135 130 131 127 132 123 Z' stroke='%23DFCBB9' stroke-width='1.1' stroke-opacity='0.08' stroke-linecap='round'/%3E%3C!-- Peppercorns / Coriander Seeds --%3E%3Ccircle cx='95' cy='75' r='3.5' stroke='%23DFCBB9' stroke-width='0.9' stroke-opacity='0.07'/%3E%3Ccircle cx='102' cy='82' r='2.5' stroke='%23DFCBB9' stroke-width='0.8' stroke-opacity='0.06'/%3E%3Ccircle cx='88' cy='82' r='2.8' stroke='%23DFCBB9' stroke-width='0.8' stroke-opacity='0.06'/%3E%3C!-- Bay Leaf --%3E%3Cpath d='M85 140 C75 125 90 110 105 120 C120 130 105 155 85 140 Z' stroke='%23DFCBB9' stroke-width='1' stroke-opacity='0.07'/%3E%3Cpath d='M85 140 Q95 128 105 120' stroke='%23DFCBB9' stroke-width='0.7' stroke-opacity='0.06'/%3E%3C/svg%3E");
+}
+
+/* Secondary Navigation Strip Warm Texture */
+.bg-secondary-spice-nav {
+  background: linear-gradient(180deg, #321A10 0%, #25130C 100%);
+  border-bottom: 1px solid #4D2817;
+}
+
+/* Content Surface Card Levels */
+.bg-cream-surface {
+  background-color: #FAF7F2;
+  background-image: radial-gradient(#E8DFD3 0.6px, transparent 0.6px);
+  background-size: 20px 20px;
+}
+
+.bg-dark-spice-surface {
+  background: linear-gradient(145deg, #2A170F 0%, #1F1009 100%);
+  border: 1px solid #4A2818;
+}
+
+/* Typography classes */
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Luxury spice card shadows & elevation */
+.shadow-spice-sm {
+  box-shadow: 0 2px 8px -2px rgba(28, 14, 7, 0.18), 0 1px 3px -1px rgba(28, 14, 7, 0.12);
+}
+
+.shadow-spice-md {
+  box-shadow: 0 8px 24px -6px rgba(24, 11, 5, 0.28), 0 2px 8px -2px rgba(24, 11, 5, 0.16);
+}
+
+.shadow-spice-lg {
+  box-shadow: 0 16px 38px -10px rgba(18, 8, 4, 0.42), 0 6px 16px -3px rgba(18, 8, 4, 0.2);
+}
+
+.shadow-spice-hover {
+  box-shadow: 0 22px 48px -12px rgba(229, 140, 54, 0.22), 0 8px 20px -4px rgba(24, 11, 5, 0.35);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #25130C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5B331E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8C4B27;
+}
+
